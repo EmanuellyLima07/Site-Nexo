@@ -1,0 +1,548 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Meta tags essenciais para responsividade e SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nexo - Plataforma que conecta criadores de conteúdo e empresas">
+    <meta name="keywords" content="nexo, criadores de conteúdo, empresas, plataforma, digital">
+    <meta name="author" content="Nexo">
+    
+    <!-- Título da página -->
+    <title>Nexo - Conectando Criadores e Empresas</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Pré-carregamento de fontes para performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Arquivo CSS principal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho principal com navegação -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Navegação principal">
+            <!-- Logo da empresa -->
+            <div class="logo">
+                <a href="#home" aria-label="Nexo - Página inicial">
+                    <span class="logo-text">NEXO</span>
+                </a>
+            </div>
+            
+            <!-- Menu de navegação principal -->
+            <ul class="nav-menu" role="menubar">
+                <li role="none">
+                    <a href="#home" class="nav-link active" role="menuitem" aria-current="page">Home</a>
+                </li>
+                <li role="none">
+                    <a href="#sobre" class="nav-link" role="menuitem">Sobre</a>
+                </li>
+                <li role="none">
+                    <a href="#servicos" class="nav-link" role="menuitem">Serviços</a>
+                </li>
+                <li role="none">
+                    <a href="#contato" class="nav-link" role="menuitem">Contato</a>
+                </li>
+            </ul>
+            
+            <!-- Botões de autenticação -->
+            <div class="auth-buttons">
+                <button class="btn-secondary" id="btn-entrar">Entrar</button>
+                <button class="btn-primary" id="btn-cadastrar">Cadastre-se</button>
+            </div>
+            
+            <!-- Botão do menu mobile -->
+            <button class="mobile-menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal da página -->
+    <main role="main">
+        <!-- Seção Hero/Destaque da página inicial -->
+        <section id="home" class="hero-section" aria-labelledby="hero-title">
+            <div class="hero-container">
+                <!-- Conteúdo textual principal -->
+                <div class="hero-content">
+                    <h1 id="hero-title" class="hero-title">
+                        <span class="hero-welcome">WELCOME</span>
+                        <span class="hero-brand">TO NEXO</span>
+                    </h1>
+                    <p class="hero-description">
+                        Conectamos criadores de conteúdo talentosos com empresas inovadoras. 
+                        Descubra oportunidades, construa parcerias e transforme sua presença digital.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="cta-button primary" aria-describedby="cta-description">
+                            GET STARTED
+                        </button>
+                        <span id="cta-description" class="sr-only">Começar jornada com Nexo</span>
+                    </div>
+                </div>
+                
+                <!-- Elemento gráfico decorativo -->
+                <div class="hero-graphic" aria-hidden="true">
+                    <div class="geometric-shape"></div>
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Criadores de Conteúdo -->
+        <section id="criadores" class="creators-section" aria-labelledby="creators-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="creators-title" class="section-title">Criadores de Conteúdo</h2>
+                    <p class="section-subtitle">Conecte-se com talentos digitais</p>
+                </header>
+                
+                <!-- Grid de criadores -->
+                <div class="creators-grid">
+                    <!-- Card de criador 1 -->
+                    <article class="creator-card">
+                        <div class="creator-image">
+                            <div class="placeholder-avatar">👤</div>
+                        </div>
+                        <div class="creator-info">
+                            <h3 class="creator-name">Ana Silva</h3>
+                            <div class="creator-details">
+                                <span class="creator-email">ana.silva@email.com</span>
+                                <span class="creator-category">Lifestyle</span>
+                                <span class="creator-platform">Instagram</span>
+                                <span class="creator-followers">150K seguidores</span>
+                                <span class="creator-phone">(11) 99999-1234</span>
+                            </div>
+                            <p class="creator-description">
+                                Criadora de conteúdo focada em lifestyle e bem-estar. 
+                                Especialista em engajamento autêntico e parcerias estratégicas.
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <!-- Card de criador 2 -->
+                    <article class="creator-card">
+                        <div class="creator-image">
+                            <div class="placeholder-avatar">👤</div>
+                        </div>
+                        <div class="creator-info">
+                            <h3 class="creator-name">Carlos Tech</h3>
+                            <div class="creator-details">
+                                <span class="creator-email">carlos@techcreator.com</span>
+                                <span class="creator-category">Tecnologia</span>
+                                <span class="creator-platform">YouTube</span>
+                                <span class="creator-followers">300K seguidores</span>
+                                <span class="creator-phone">(11) 99999-5678</span>
+                            </div>
+                            <p class="creator-description">
+                                Especialista em tecnologia e inovação. Cria conteúdo educativo 
+                                sobre gadgets, programação e tendências digitais.
+                            </p>
+                        </div>
+                    </article>
+                    
+                    <!-- Card de criador 3 -->
+                    <article class="creator-card">
+                        <div class="creator-image">
+                            <div class="placeholder-avatar">👤</div>
+                        </div>
+                        <div class="creator-info">
+                            <h3 class="creator-name">Maria Fitness</h3>
+                            <div class="creator-details">
+                                <span class="creator-email">maria@fitnesscontent.com</span>
+                                <span class="creator-category">Fitness</span>
+                                <span class="creator-platform">TikTok</span>
+                                <span class="creator-followers">500K seguidores</span>
+                                <span class="creator-phone">(11) 99999-9012</span>
+                            </div>
+                            <p class="creator-description">
+                                Personal trainer e influenciadora fitness. Foco em treinos 
+                                práticos e motivação para vida saudável.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Perfil Detalhado do Criador -->
+        <section id="perfil-criador" class="creator-profile-section" aria-labelledby="profile-title">
+            <div class="container">
+                <div class="profile-header">
+                    <div class="profile-image">
+                        <div class="placeholder-avatar large">👤</div>
+                    </div>
+                    <div class="profile-info">
+                        <h2 id="profile-title" class="profile-name">Ana Silva</h2>
+                        <p class="profile-platform">Instagram</p>
+                        <p class="profile-handle">@ana_lifestyle</p>
+                        <div class="profile-contact">
+                            <p><strong>Email:</strong> ana.silva@email.com</p>
+                            <p><strong>Telefone:</strong> (11) 99999-1234</p>
+                            <p><strong>Categoria:</strong> Lifestyle</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="profile-description">
+                    <h3>Sobre</h3>
+                    <p>
+                        Criadora de conteúdo apaixonada por lifestyle, moda e bem-estar. 
+                        Com mais de 5 anos de experiência, desenvolvo conteúdo autêntico 
+                        que conecta marcas aos seus públicos de forma natural e engajada.
+                    </p>
+                </div>
+                
+                <div class="profile-gallery">
+                    <h3>Portfolio</h3>
+                    <div class="gallery-grid">
+                        <div class="gallery-item">📸</div>
+                        <div class="gallery-item">📸</div>
+                        <div class="gallery-item">📸</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" class="about-section" aria-labelledby="about-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="about-title" class="section-title">Sobre o Nexo</h2>
+                    <p class="section-subtitle">Conectando talentos e oportunidades</p>
+                </header>
+                
+                <div class="about-content">
+                    <div class="about-dual-section">
+                        <!-- Seção para criadores -->
+                        <div class="about-creators">
+                            <div class="about-icon">🎨</div>
+                            <h3>Para Criadores</h3>
+                            <p>
+                                Encontre as melhores oportunidades de parceria com empresas 
+                                que valorizam seu talento. Nossa plataforma conecta você 
+                                diretamente com marcas que buscam autenticidade e engajamento.
+                            </p>
+                            <div class="about-image-placeholder">
+                                <span>Imagem Criador de Conteúdo</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Seção para empresas -->
+                        <div class="about-companies">
+                            <div class="about-icon">🏢</div>
+                            <h3>Para Empresas</h3>
+                            <p>
+                                Descubra criadores de conteúdo alinhados com os valores da 
+                                sua marca. Acesse perfis detalhados, métricas de engajamento 
+                                e construa campanhas de marketing digital eficazes.
+                            </p>
+                            <div class="about-image-placeholder">
+                                <span>Imagem Empresa</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Serviços -->
+        <section id="servicos" class="services-section" aria-labelledby="services-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="services-title" class="section-title">Nossos Serviços</h2>
+                    <p class="section-subtitle">Como podemos te ajudar hoje?</p>
+                </header>
+                
+                <div class="services-grid">
+                    <div class="service-item">
+                        <h3>Conexão Inteligente</h3>
+                        <p>Algoritmo avançado que conecta criadores e empresas com base em afinidade, valores e objetivos.</p>
+                    </div>
+                    
+                    <div class="service-item">
+                        <h3>Gestão de Campanhas</h3>
+                        <p>Ferramentas completas para criação, acompanhamento e análise de campanhas de marketing digital.</p>
+                    </div>
+                    
+                    <div class="service-item">
+                        <h3>Analytics Avançado</h3>
+                        <p>Relatórios detalhados sobre performance, engajamento e ROI das suas parcerias.</p>
+                    </div>
+                    
+                    <div class="service-item">
+                        <h3>Suporte Especializado</h3>
+                        <p>Equipe dedicada para auxiliar em negociações, contratos e otimização de resultados.</p>
+                    </div>
+                </div>
+                
+                <div class="services-cta">
+                    <h3>Como posso te ajudar hoje?</h3>
+                    <button class="cta-button primary">Fale comigo</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contato" class="contact-section" aria-labelledby="contact-title">
+            <div class="container">
+                <header class="section-header">
+                    <h2 id="contact-title" class="section-title">Fale conosco</h2>
+                    <p class="section-subtitle">Estamos aqui para ajudar você</p>
+                </header>
+                
+                <div class="contact-content">
+                    <!-- Formulário de contato -->
+                    <form class="contact-form" aria-label="Formulário de contato" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nome completo</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                class="form-input" 
+                                required 
+                                aria-describedby="name-error"
+                                autocomplete="name"
+                            >
+                            <span id="name-error" class="error-message" role="alert" aria-live="polite"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                class="form-input" 
+                                required 
+                                aria-describedby="email-error"
+                                autocomplete="email"
+                            >
+                            <span id="email-error" class="error-message" role="alert" aria-live="polite"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Mensagem</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                class="form-textarea" 
+                                rows="5" 
+                                required 
+                                aria-describedby="message-error"
+                                placeholder="Como podemos ajudar você?"
+                            ></textarea>
+                            <span id="message-error" class="error-message" role="alert" aria-live="polite"></span>
+                        </div>
+                        
+                        <button type="submit" class="cta-button primary form-submit">
+                            Enviar Mensagem
+                        </button>
+                        
+                        <!-- Mensagem de sucesso/erro -->
+                        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+                    </form>
+                    
+                    <!-- Informações de contato -->
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">📧</div>
+                            <div class="contact-details">
+                                <strong>E-mail</strong>
+                                <a href="mailto:contato@nexo.com" class="contact-link">contato@nexo.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">📱</div>
+                            <div class="contact-details">
+                                <strong>Telefone</strong>
+                                <a href="tel:+5511999999999" class="contact-link">+55 (11) 99999-9999</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon" aria-hidden="true">📍</div>
+                            <div class="contact-details">
+                                <strong>Localização</strong>
+                                <span>São Paulo, SP - Brasil</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal de Login -->
+    <div id="login-modal" class="modal" role="dialog" aria-labelledby="login-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <h2 id="login-title">Bem-vindo ao Nexo</h2>
+            <p class="modal-subtitle">Faça login para continuar</p>
+            
+            <form class="login-form" novalidate>
+                <div class="form-group">
+                    <label for="login-email" class="form-label">Login</label>
+                    <input 
+                        type="email" 
+                        id="login-email" 
+                        name="email" 
+                        class="form-input" 
+                        required
+                        autocomplete="email"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="login-password" class="form-label">Senha</label>
+                    <input 
+                        type="password" 
+                        id="login-password" 
+                        name="password" 
+                        class="form-input" 
+                        required
+                        autocomplete="current-password"
+                    >
+                </div>
+                
+                <button type="submit" class="cta-button primary full-width">
+                    Entrar
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Cadastro -->
+    <div id="register-modal" class="modal" role="dialog" aria-labelledby="register-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar modal">&times;</button>
+            <h2 id="register-title">Cadastre-se no Nexo</h2>
+            <p class="modal-subtitle">Crie sua conta e comece a conectar</p>
+            
+            <form class="register-form" novalidate>
+                <div class="form-group">
+                    <label for="register-name" class="form-label">Nome completo</label>
+                    <input 
+                        type="text" 
+                        id="register-name" 
+                        name="name" 
+                        class="form-input" 
+                        required
+                        autocomplete="name"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-email" class="form-label">E-mail</label>
+                    <input 
+                        type="email" 
+                        id="register-email" 
+                        name="email" 
+                        class="form-input" 
+                        required
+                        autocomplete="email"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="register-password" class="form-label">Senha</label>
+                    <input 
+                        type="password" 
+                        id="register-password" 
+                        name="password" 
+                        class="form-input" 
+                        required
+                        autocomplete="new-password"
+                    >
+                </div>
+                
+                <div class="form-group">
+                    <label for="user-type" class="form-label">Tipo de usuário</label>
+                    <select id="user-type" name="userType" class="form-input" required>
+                        <option value="">Selecione...</option>
+                        <option value="creator">Criador de Conteúdo</option>
+                        <option value="company">Empresa</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="cta-button primary full-width">
+                    Cadastrar
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Logo e descrição -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">NEXO</span>
+                    </div>
+                    <p class="footer-description">
+                        Conectando criadores de conteúdo e empresas para construir o futuro digital.
+                    </p>
+                </div>
+                
+                <!-- Links rápidos -->
+                <div class="footer-links">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <nav aria-label="Links do rodapé">
+                        <ul class="footer-nav">
+                            <li><a href="#home" class="footer-link">Home</a></li>
+                            <li><a href="#sobre" class="footer-link">Sobre</a></li>
+                            <li><a href="#servicos" class="footer-link">Serviços</a></li>
+                            <li><a href="#contato" class="footer-link">Contato</a></li>
+                        </ul>
+                    </nav>
+                </div>
+                
+                <!-- Redes sociais -->
+                <div class="footer-social">
+                    <h4 class="footer-title">Siga-nos</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn do Nexo">
+                            <span aria-hidden="true">💼</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter do Nexo">
+                            <span aria-hidden="true">🐦</span>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram do Nexo">
+                            <span aria-hidden="true">📷</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Direitos autorais -->
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; <span id="current-year">2024</span> Nexo. Todos os direitos reservados.
+                </p>
+                <p class="footer-tech">
+                    Desenvolvido com ❤️ e tecnologia de ponta
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão de voltar ao topo -->
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo da página" title="Voltar ao topo">
+        <span aria-hidden="true">↑</span>
+    </button>
+
+    <!-- Script JavaScript principal -->
+    <script src="script.js"></script>
+</body>
+</html>
